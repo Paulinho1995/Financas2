@@ -17,6 +17,6 @@ class Transacao(models.Model):
     tipo = models.CharField(max_length=10, choices=TIPO_CHOICES)
     status = models.CharField(max_length=10, choices=STATUS_CHOICES, default='PENDENTE')
     usuario = models.ForeignKey(Usuario, on_delete=models.CASCADE)
-
+    categoria = models.ForeignKey(Categorias, on_delete=models.SET_NULL, null=True, blank=True)
     def __str__(self):
         return f"{self.descricao} - {self.valor}"
