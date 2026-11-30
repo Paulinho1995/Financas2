@@ -1,0 +1,27 @@
+# Ambiente virtual
+venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Banco de dados local
+db.sqlite3
+
+# Cache de ferramentas
+.mypy_cache/
+
+# Variáveis de ambiente
+.env
+
+# Dump do banco
+dados.json
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
